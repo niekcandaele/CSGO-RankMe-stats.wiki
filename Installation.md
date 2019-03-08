@@ -2,6 +2,12 @@ You want this bot to be online 24/7 so I **highly** suggest you install this on 
 
 In this guide, I will assume you are installing this on a Linux server running Ubuntu. The bot will work on other distros or Windows, installation steps will be very similar.
 
+If you do not have a server yet, you can use one of these referral links to get some free credit and support the project :).
+
+* [DigitalOcean - $100 credit](https://m.do.co/c/9053905671f8)
+* [Vultr - $50 credit](https://www.vultr.com/?ref=7942157-4F)
+
+
 # Installing Node.js
 
 You can download Node.js from their [website](https://nodejs.org/en/). To run this bot you will need atleast version V8.x.
