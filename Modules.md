@@ -18,7 +18,7 @@ top list will output a list of all fields that can be sorted against.
 
 * Lookup <steamID>
 
-Lookup a players stats by steam ID
+Lookup a players stats by steam ID, you can use any format you wish.
 
 # Historical data
 
