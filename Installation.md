@@ -1,5 +1,12 @@
 You want this bot to be online 24/7 so I **highly** suggest you install this on a server. While you can install it on your local computer, that means the bot will go offline whenever your PC is shut down.
 
+
+***
+
+No idea how to even get started? Are you scared of the command line? Would you rather I host the application for you? Please consider filling out [this form](https://forms.gle/bUtZrF5ggQEkBXhQA).
+
+***
+
 In this guide, I will assume you are installing this on a Linux server running Ubuntu. The bot will work on other distros or Windows, installation steps will be very similar.
 
 If you do not have a server yet, you can use one of these referral links to get some free credit and support the project :).
