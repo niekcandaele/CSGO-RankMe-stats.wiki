@@ -3,7 +3,7 @@ You want this bot to be online 24/7 so I **highly** suggest you install this on 
 
 ***
 
-No idea how to even get started? Are you scared of the command line? Would you rather I host the application for you? Please consider filling out [this form](https://forms.gle/bUtZrF5ggQEkBXhQA).
+No idea how to even get started? Are you scared of the command line? Would you rather I host the application for you? I am considering turning this into a SaaS product, you can fill out [this form](https://forms.gle/bUtZrF5ggQEkBXhQA) to subscribe to updates.
 
 ***
 
@@ -14,8 +14,21 @@ If you do not have a server yet, you can use one of these referral links to get 
 * [DigitalOcean - $100 credit](https://m.do.co/c/9053905671f8)
 * [Vultr - $50 credit](https://www.vultr.com/?ref=7942157-4F)
 
+# Docker
 
-# Installing Node.js
+- Make sure [Docker is installed](https://docs.docker.com/install/).
+- [Create a .env file with database credentials](https://github.com/niekcandaele/CSGO-RankMe-stats/wiki/Configuration#env-file)
+
+`docker run --env-file ~/.env catalysm/csgo-rankme:latest`
+
+You can now access the application by browsing to `http://ip-address:8080`
+
+Expanded example:
+
+`docker run -d --restart on-failure:5 --memory="1g" --name rankme-stats -p 8081:8080 --env-file ~/.env catalysm/csgo-rankme:latest`
+
+# Manual install
+## Installing Node.js
 
 You can download Node.js from their [website](https://nodejs.org/en/). To run this bot you will need atleast version V8.x.
 
@@ -33,54 +46,25 @@ node -v
 npm -v
 ```
 
-# Installing the bot
+## Installing the application
 
 Download the latest release from [Github](https://github.com/niekcandaele/CSGO-RankMe-Discord/releases).
 
-`curl -L https://github.com/niekcandaele/CSGO-RankMe-Discord/archive/v1.0.1.tar.gz | tar zx`
+`curl -L https://github.com/niekcandaele/CSGO-RankMe-Discord/archive/vx.x.x.tar.gz | tar zx`
 (Check the version number you are downloading in this command)
 
 This command has downloaded the files and extracted them into a new folder, let's enter that folder
 
-`cd CSGO-RankMe-Discord-1.0.1/`
+`cd CSGO-RankMe-Discord-vx.x.x/`
 
 Now, we must install the dependencies. This command may take a minute, do **not** cancel it.
 
 `npm install --only=prod`
 
-# Configuring the bot
-
-This is done via a special `.env` file. Copy the example file to a new file.
-
-`cp .env.example .env`
-
-Let's edit this file. `nano` is the easiest editor to use but feel free to use any other text editor.
-
-`nano .env`
-
-You will see we need database connection details and a discord token.
-
-* MySQL connection data
-
-These details can be the same as what you have configured in the stats plugin.
-
-* Discord Token
-
-To get a discord token, you must create a bot [here](https://discordapp.com/developers/applications/me). I wont go into too much detail in this guide, you can google if you need more info or use [this guide by reactiflux](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token).
-
-After filling all these config variables, your .env file should look similar to this:
+## [Configuring the application](https://github.com/niekcandaele/CSGO-RankMe-stats/wiki/Configuration)
 
 
-```
-MYSQL_DB=CSGO
-MYSQL_TABLE=rankme
-MYSQL_HOST=192.168.1.100
-MYSQL_PASSWORD=secretpassword
-MYSQL_USER=stats
-DISCORD_TOKEN=NTAxxxxxxMTk3NDIxNTY5.DtA7kA.ZN7FjscdxxxxxxjlntZliOxUo
-```
-
-# Running the bot
+## Running the application
 
 Let's try running the bot now!
 
@@ -89,7 +73,7 @@ Let's try running the bot now!
 
 If everything went well, you will see no errors and the bot will come online.
 
-# Auto start after a system reboot & daemonizing
+## Auto start after a system reboot & daemonizing
 
 There are many ways to do this. I will show you an example with [PM2](http://pm2.keymetrics.io/)
 
