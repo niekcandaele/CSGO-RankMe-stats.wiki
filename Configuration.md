@@ -26,6 +26,7 @@ After filling all these config variables, your .env file should look similar to 
 MYSQL_DB=CSGO
 MYSQL_TABLE=rankme
 MYSQL_HOST=192.168.1.100
+MYSQL_PORT=3306
 MYSQL_PASSWORD=secretpassword
 MYSQL_USER=stats
 DISCORD_TOKEN=NTAxxxxxxMTk3NDIxNTY5.DtA7kA.ZN7FjscdxxxxxxjlntZliOxUo
